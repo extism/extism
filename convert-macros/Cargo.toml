@@ -16,11 +16,11 @@ extism-path = []
 extism-pdk-path = []
 
 [dependencies]
-manyhow.version = "0.11.0"
-proc-macro-crate = "3.1.0"
-proc-macro2 = "1.0.78"
-quote = "1.0.35"
-syn = { version = "2.0.48", features = ["derive"] }
+manyhow.version = "0.11.4"
+proc-macro-crate = "3.5.0"
+proc-macro2 = "1.0.107"
+quote = "1.0.47"
+syn = { version = "2.0.119", features = ["derive"] }
 
 [dev-dependencies]
-trybuild = "1.0.89"
+trybuild = "1.0.126"
